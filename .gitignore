@@ -1,0 +1,30 @@
+# Python cache / build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local notes not intended for the new repo
+EXPERIMENT_NOTES.md
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
